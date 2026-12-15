@@ -1,6 +1,6 @@
 # DYLAN TAYLOR
 
-**Senior Principal Engineer | Regulated Systems Architecture | Technical Leadership**
+**Principal IT Operations Engineer | Regulated Systems Architecture | Technical Leadership**
 
 📧 dylan@motoyuki.dev | 📞 (916) 468-8879 | 📍 Seattle, WA
 
